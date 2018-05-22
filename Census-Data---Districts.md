@@ -11,4 +11,4 @@ MODIS data is aggregated at [districtIndia2011.csv](https://docs.google.com/spre
 
 After merging this data we get [district.csv](https://github.com/saurabhkumar13/gee/blob/master/diff_dist.csv)
 
-We can use [census_prediction2.py](https://github.com/saurabhkumar13/gee/blob/master/census_prediction2.py)
+We can use [census_prediction2.py](https://github.com/saurabhkumar13/gee/blob/master/census_prediction2.py) to get the confusion matrices on census labels with the gathered data
